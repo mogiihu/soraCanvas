@@ -1,0 +1,8 @@
+{
+  "name": "批量生成分镜",
+  "description": "An advanced AI-powered application that parses storyboard JSON files and uses Google's Veo model to generate high-quality video previews for each scene.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
